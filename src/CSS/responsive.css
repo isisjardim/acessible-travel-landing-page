@@ -1,0 +1,45 @@
+@media (max-width: 768px) {
+  .header__container {
+    position: relative;
+  }
+
+  .navigation {
+    display: none;
+  }
+
+  .menu-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .hero {
+    min-height: auto;
+    padding-block: var(--space-2xl);
+  }
+
+  .hero__content {
+    text-align: left;
+  }
+
+  .hero__label {
+    font-size: 0.75rem;
+  }
+
+  h1 {
+    font-size: 2.25rem;
+  }
+
+  .hero__description {
+    font-size: 1rem;
+  }
+
+  .hero__actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .button {
+    width: 100%;
+  }
+}

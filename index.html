@@ -5,16 +5,38 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Acessible Travel</title>
+
+    <link rel="stylesheet" href="./src/CSS/reset.css">
+    <link rel="stylesheet" href="./src/CSS/variables.css">
+    <link rel="stylesheet" href="./src/CSS/style.css">
+    <link rel="stylesheet" href="./src/CSS/responsive.css"
 </head>
 
 <body>
-    <header>
-        <a href="#" aria-label="Acessible Travel Homepage">
-            Acessible Travel
-        </a>
+    <header class="header">
+        <div class="header_container">
+            <a  class="logo" href="#" aria-label="Acessible Travel Homepage">
+                Acessible Travel
+            </a>
 
-        <button type="button" aria-label="Opens navigation menu" aria-controls="main-navigation"
-            aria-expanded="false">Menu</button>
+            <button class="menu-button"
+            type="button" 
+            aria-label="Opens navigation menu" 
+            aria-controls="main-navigation"
+            aria-expanded="false">
+            Menu
+        </button>
+
+        <nav class="navigation" id="main-navigation" aria-label="Main navigation">
+            <ul class="navigation_list">
+                <li><a href="#destinations">Destinations</a></li>
+                <li><a href="#benefits">Benefits</a></li>
+                <li><a href="#privacy">Privacy</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#accessibility">Accessibility</a></li>
+            </ul>
+        </nav>
+        </div>
     </header>
 
     <main>
@@ -34,7 +56,7 @@
                 </p>
 
                 <div class="hero_actions">
-                    <a class="button button--primary"href="#destinations">
+                    <a class="button button--primary" href="#destinations">
                         Explore Destinations
                     </a>
 
@@ -50,8 +72,8 @@
         </section>
 
         <section id="destinations">
-                <h2>Destinations</h2>
-                <p>Explore calm and acessible places to visit.</p>
+            <h2>Destinations</h2>
+            <p>Explore calm and acessible places to visit.</p>
         </section>
 
         <section id="benefits">
@@ -72,8 +94,6 @@
         <section id="accessibility">
             <h2>Accessibility</h2>
             <p> This project follows basic accessibility practices for study purposes.</p>
-            
-            
         </section>
     </main>
 
